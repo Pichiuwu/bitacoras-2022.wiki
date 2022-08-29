@@ -1,4 +1,4 @@
-Esta semana, creamos un nodo de ROS que se subscriba al tópico donde publica el joystick del Duckiebot: 'sensor_msgs/joy' y 
+Esta semana, creamos un nodo de ROS que se subscribía al tópico donde publica el joystick del Duckiebot: 'sensor_msgs/joy' y 
 mapeamos 2 ejes del joystick del rango [-1, 1] a los rangos: [0, 1], [-pi/2, pi/2], [-10,10], con prints en la consola con los resultados.
 
 Los ejes o axis del joystick que utilizamos estaban en la posición 0, 1 y 3 de la lista que mostraba los valores de los ejes. Además, utilizamos una función condicional para dar la instrucción de si es presionado el botón "B", que todos los los valores en los ejes y en los botones sean 0.
@@ -9,4 +9,4 @@ https://github.com/Pichiuwu/bitacoras-2022/blob/a4f2da9aeef7f2abe1ed58e0d3eae885
 En lo personal me costó bastante comprender los espacios en los que trabajamos al inicio debido a que nunca había programado algo por el estilo. De todas formas, me acordaba del curso de programación lo que hizo que no se me hiciera difícil hacer las funciones. Uno de mis compañeros de grupo tenía experiencia previa con robots, lo que aportó bastante al grupo explicándonos conceptos generales.
 Además, algunos pasos que se debían realizar no estaban explicitados en el power point por lo que no entendí mucho lo que mi compañero con más experiencia ya sabía realizar.
 
-La clase fue muy útil para entender el funcionamiento de los nodos, los tópicos y los nodos publisher y suscriber. Un problema que me surgió al leer las instrucciones, fueron las 2 últimas diapositivas del power point ya que me costó entender a qué se referían. Para próximos trabajos me gustaría que expliquen con profundidad los espacios de trabajo para entender mejor dónde se generan las instrucciones que programamos para el joystick.
+La clase fue muy útil para entender el funcionamiento de los nodos, los tópicos y los nodos publisher y suscriber. Un problema que me surgió al leer las instrucciones, fueron las 2 últimas diapositivas del power point ya que me costó entender a qué se referían. Para próximos trabajos me gustaría que expliquen con profundidad los espacios de trabajo, desde un punto de vista más aplicado, para entender mejor dónde se generan las instrucciones que programamos para el joystick.
