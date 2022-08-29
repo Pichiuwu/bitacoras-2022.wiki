@@ -9,14 +9,4 @@ https://github.com/Pichiuwu/bitacoras-2022/blob/a4f2da9aeef7f2abe1ed58e0d3eae885
 En lo personal me costó bastante comprender los espacios en los que trabajamos al inicio debido a que nunca había programado algo por el estilo. De todas formas, me acordaba del curso de programación lo que hizo que no se me hiciera difícil hacer las funciones. Uno de mis compañeros de grupo tenía experiencia previa con robots, lo que aportó bastante al grupo explicándonos conceptos generales.
 Además, algunos pasos que se debían realizar no estaban explicitados en el power point por lo que no entendí mucho lo que mi compañero con más experiencia ya sabía realizar.
 
-La clase fue muy útil para entender el funcionamiento de los nodos, los tópicos y los nodos publisher y suscriber. Un problema que me surgió al leer las instrucciones fue la parte final del powr point ya que me costó entender a que se refería...  
-
-Mencionar las actividades realizadas respecto al curso y el desafío semanal
-¿Cómo enfrentaste el desafío?
-¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
-¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
-Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
-¿Qué aprendizajes obtuviste al realizar el desafío?
-
-En el siguiente link se puede ver la consola con los resultados obtenidos en la capacitación:
-https://github.com/Pichiuwu/bitacoras-2022/blob/a4f2da9aeef7f2abe1ed58e0d3eae885ee6360dc/Resultados%20clase%202
+La clase fue muy útil para entender el funcionamiento de los nodos, los tópicos y los nodos publisher y suscriber. Un problema que me surgió al leer las instrucciones, fueron las 2 últimas diapositivas del power point ya que me costó entender a qué se referían. Para próximos trabajos me gustaría que expliquen con profundidad los espacios de trabajo para entender mejor dónde se generan las instrucciones que programamos para el joystick.
