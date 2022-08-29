@@ -7,3 +7,4 @@ Mencionar las actividades realizadas respecto al curso y el desafío semanal
 Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
 ¿Qué aprendizajes obtuviste al realizar el desafío?
 
+https://github.com/Pichiuwu/bitacoras-2022/blob/a4f2da9aeef7f2abe1ed58e0d3eae885ee6360dc/Resultados%20clase%202
