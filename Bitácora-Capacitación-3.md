@@ -1,1 +1,9 @@
-a
+Me fue muy útil la capacitación de esta semana debido principalmente a los conceptos vistos en clases ya que la explicación fue muy detallada. Lo que consideré más útil de esta explicación fue la explicación de cada comando utilizado y su significado en inglés, por ejemplo, cd que significa change directory, además de la explicación sobre las carpetas y cómo se abría y visualizaba los elementos de cada una.  
+
+Luego, en la capacitación, mapeamos el análogo del joystick a movimiento de ruedas, tal que el robot pudo moverse hacia adelante/atrás y girar. En este desafío nos demoramos bastante ya que buscamos los botones óptimos del joystick para que sea fácil indicarle al robot si moverse hacia adelante y atrás o girar. Además, al amplificar nuestros ejes (axis) para aumentar la rapidez del vehículo, nos encontramos con la dificultad de que para valores pequeños que le apliquemos a la velocidad, también estos se amplifican por lo que el error que el joystick presenta al no estar centrado en 0, hace que la velocidad se amplifique y que se mueva sin manejarlo. Lo anterior, aún no lo solucionamos completamente pero definimos una función tal que para valores pequeños de los ejes, la velocidad lineal se haga 0. 
+
+Lo anterior, lo podemos ver el siguiente link:
+
+
+Además, logramos en el desafío que al presionar el botón "B", todos los movimientos se hagan 0, tanto la velocidad lineal como la velocidad angular.
+Para terminar, considero que trabajamos eficientemente aunque no hayamos alcanzado a definir movimientos precisos para nuestro vehículo. Podríamos haber terminado si a alguno se le ocurrían las soluciones precisas a los problemas de las velocidades desde un principio pero considero que fue útil el trabajo en equipo realizado.
