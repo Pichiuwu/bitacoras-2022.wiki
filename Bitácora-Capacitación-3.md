@@ -3,7 +3,6 @@ Me fue muy útil la capacitación de esta semana debido principalmente a los con
 Luego, en la capacitación, mapeamos el análogo del joystick a movimiento de ruedas, tal que el robot pudo moverse hacia adelante/atrás y girar. En este desafío nos demoramos bastante ya que buscamos los botones óptimos del joystick para que sea fácil indicarle al robot si moverse hacia adelante y atrás o girar. Además, al amplificar nuestros ejes (axis) para aumentar la rapidez del vehículo, nos encontramos con la dificultad de que para valores pequeños que le apliquemos a la velocidad, también estos se amplifican por lo que el error que el joystick presenta al no estar centrado en 0, hace que la velocidad se amplifique y que se mueva sin manejarlo. Lo anterior, aún no lo solucionamos completamente pero definimos una función tal que para valores pequeños de los ejes, la velocidad lineal se haga 0. 
 
 Lo anterior, lo podemos ver el siguiente link:
-
 https://github.com/maxfloresv/duckietown/blob/main/src/test.py
 
 Además, logramos en el desafío que al presionar el botón "B", todos los movimientos se hagan 0, tanto la velocidad lineal como la velocidad angular.
