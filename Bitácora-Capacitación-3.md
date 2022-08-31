@@ -4,6 +4,7 @@ Luego, en la capacitación, mapeamos el análogo del joystick a movimiento de ru
 
 Lo anterior, lo podemos ver el siguiente link:
 
+https://github.com/maxfloresv/duckietown/blob/main/src/test.py
 
 Además, logramos en el desafío que al presionar el botón "B", todos los movimientos se hagan 0, tanto la velocidad lineal como la velocidad angular.
 Para terminar, considero que trabajamos eficientemente aunque no hayamos alcanzado a definir movimientos precisos para nuestro vehículo. Podríamos haber terminado si a alguno se le ocurrían las soluciones precisas a los problemas de las velocidades desde un principio pero considero que fue útil el trabajo en equipo realizado.
