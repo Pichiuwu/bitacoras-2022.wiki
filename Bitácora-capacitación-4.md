@@ -10,4 +10,5 @@ Lo que más me costó fue comprender las funciones que transformaban las imágen
 
 Para finalizar, considero apropiado que todos en la capacitación dejamos nuestros códigos hasta donde habíamos llegado ya que no terminamos el desafío completamente. Esto nos da la oportunidad de terminar el código la siguiente clase comprendiendo lo que estamos realizando y no terminarlo rápidamente.
 
+En la siguiente imagen se puede ver el funcionamiento de la cámara del duckiebot sin haber realizado la máscara aún.
 ![IMG_0167](https://user-images.githubusercontent.com/111795826/189147087-85e8fd29-669e-4e5b-b370-e60589c94f14.jpeg)
