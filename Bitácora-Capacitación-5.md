@@ -7,4 +7,6 @@ En lo personal, con respecto a los conceptos vistos en clases los encontré más
 En el siguiente link se encuentra lo realizado en la capacitación:
 https://github.com/Pichiuwu/bitacoras-2022/blob/main/C%C3%B3digo%20Capacitaciones/Resultados%20clase%205
 
- Para finalizar, me sirvió mucho la capacitación para practicar cómo abrir la cámara y nuestro espacio dónde está el código fácilmente.
+Para finalizar, me sirvió mucho la capacitación para practicar cómo abrir la cámara y nuestro espacio dónde está el código fácilmente.
+Aquí va una foto de que funciona:
+![b13e3d0f-3a25-45fc-8a4b-153c146aa398](https://user-images.githubusercontent.com/111795826/192115771-dd993b2c-5dc0-4b67-8d08-798c60500b2f.jpg)
