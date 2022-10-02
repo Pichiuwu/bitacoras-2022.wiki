@@ -2,3 +2,6 @@ En la capacitación de esta semana aprendimos sobre los tipos de autonomía que 
 El perfeccionamiento de los rectángulos lo necesitábamos ya que éstos estaban encerrando sólo el cuerpo del pato y no la cabeza de éste por lo que al momento de definir un tamaño real del pato para determinar su distancia a la cámara, éste iba a ser utilizado como el cuerpo del pato y los resultados no iban a ser correctos.
 
 Por otro lado, se nos hizo rápido encontrar la distancia del pato hacia la cámara ya que las ecuaciones usadas eran relativamente simples y no había mucho espacio para el error en la implementación de éstas. Además, al final de la capacitación avanzamos un poco más con el control del duckiebot utilizando el joystick ya que cuando se trabajó en esto no utilizamos ni los botones ni los rangos adecuados. Teníamos la intención de avanzar en esta tarea fuera del horario de la capacitación pero un compañero de equipo tenía sospecha de covid por lo que no pudimos realizarlo. 
+
+En el siguiente link se observan los avances de esta capacitación:
+https://github.com/Pichiuwu/bitacoras-2022/blob/main/C%C3%B3digo%20Capacitaciones/Resultados%20clase%206
